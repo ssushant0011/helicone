@@ -2,10 +2,10 @@
 # yarn lockfile v1
 
 
-"@helicone/helpers@^1.0.1":
-  version "1.0.1"
-  resolved "https://registry.yarnpkg.com/@helicone/helpers/-/helpers-1.0.1.tgz#f586f910b59296877a08a0224574d3600de6a3f5"
-  integrity sha512-NLKH7eek00FYUUX6mwEL4Nw6TybA34AHjx8/GaFR1XyyITRJf3YFmMjNKBpLQdAcFSzTj2Tem7M+bVWBJOFQpw==
+"@helicone/helpers@^1.0.2":
+  version "1.8.3"
+  resolved "https://registry.yarnpkg.com/@helicone/helpers/-/helpers-1.8.3.tgz#ec1910fd8f6b3d2687822c523a69f2021c34d268"
+  integrity sha512-CITqMUOxveQYvr+692mfKMQljQi2m5TZ9W52dISEgenzgBAFW48a1oVv/kxCHMrPu/mqAXPxB4uSNpigfv9Myg==
 
 "@types/node-fetch@^2.6.4":
   version "2.6.11"
@@ -314,9 +314,9 @@ mime-types@^2.1.12:
     mime-db "1.52.0"
 
 minimatch@^3.1.2:
-  version "3.1.2"
-  resolved "https://registry.npmjs.org/minimatch/-/minimatch-3.1.2.tgz"
-  integrity sha512-J7p63hRiAjw1NDEww1W7i37+ByIrOWO5XQQAzZ3VOcL0PNybwpfmV/N05zFAzwQ9USyEcX6t3UO+K5aqBQOIHw==
+  version "3.1.5"
+  resolved "https://registry.yarnpkg.com/minimatch/-/minimatch-3.1.5.tgz#580c88f8d5445f2bd6aa8f3cadefa0de79fbd69e"
+  integrity sha512-VgjWUsnnT6n+NUk6eZq77zeFdpW2LWDzP6zFGrCbHXiYNul5Dzqk2HHQ5uFH2DNW5Xbp8+jVzaeNt94ssEEl4w==
   dependencies:
     brace-expansion "^1.1.7"
 
